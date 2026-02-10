@@ -1,0 +1,15 @@
+{
+    "smitu.py": {
+        "functions": [],
+        "classes": []
+    },
+    "test.py": {
+        "functions": [
+            "greet",
+            "__init__"
+        ],
+        "classes": [
+            "Employee"
+        ]
+    }
+}
